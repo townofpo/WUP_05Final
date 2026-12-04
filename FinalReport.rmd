@@ -70,7 +70,7 @@ rowPerc(table1)
 colPerc(table1)
 ```
 
-According to the descriptive results, which have been once again filtered to only show females within the data, out of 100 female participants infected with aids roughly 59% of them had taken the drug, and 41% of them had taken the placebo, meaning there is a slightly higher amount of participants who have taken the drug and also have aids. Oh noes!!!
+According to the descriptive results, which have been once again filtered to only show females within the data, out of 100 female participants infected with aids roughly 59% of them had taken the drug, and 41% of them had taken the placebo, meaning there is a relationship between taking the drug and having aides.
 
 ## Inferential Results
 
@@ -80,7 +80,8 @@ chisqtestGC(table1)
 fisher.test(table1)
 ```
 
-According to the Chi-square test, uhhh I dunno :-(
+According to the Chi-square test, which says that from observed counts, 210 individuals infected with aids have taken the drug, and 147 infected individuals have taken the placebo, meaning there is a higher number of infected individuals who have taken the drug. However, the Counts Expected by Null say that roughly 173 individuals infected with aids had taken the drug, and roughly 184 individuals infected had taken the placebo. The Chi-squared test also results in a p-value of 7.686e-05 which is tinier than 0.05. So I guess we can reject the null and say the drug is effective at preventing aides in females...?
+
 
 <!--State hypothesis clearly.  Make sure your discussion of the inferential test covers all the aspects that the test output produces, such as test statistic, p-value etc.  Make a decision about the null hypothesis, explain the assumptions on which the selected test/procedure was based, and why the chosen procedure satisfys the assumptions and is appropriate to answer the research question!-->
 
@@ -88,6 +89,9 @@ According to the Chi-square test, uhhh I dunno :-(
 
 Data from triUmp. Original question is: Is this drug effective in preventing aides on females specifically?
 
-We reject the null hypothesis and conclude that there is some relationship between the treatment drug and females infected with aides. More specifically, that females who have taken the drug have a slightly lower chance of being infected. The graphical summary and numerical results show that there are slightly fewer individuals out of a hundred who have taken the drug are infected, when compared to individuals that havent taken the drug and are infected. Because there are statistically more females than males in the study, we can infer that the results are still accurate when only focusing on females.
+We reject the null hypothesis and conclude that the drug is effective in preventing aides on females specifically... for some reason. Despite the fact that the graphs sort of suggest that there is a relationship between taking the drugs and having aides, all of the p values are still less than 0.05, meaning the null is to be rejected.
+...
+We can interpret these results as showing the general statement that there is a relationship between taking the drug and having aides, whether that is a negative or positive relationship, perhaps altering the question to more broadly ask if there is a relationship between this drug and aides statistics on females as a whole. If we reframe the question in such a way, the p value and rejection of the null makes more sense.
+
 
 <!--Discussion and conclusion here.  If you found a relationship be sure to consider whether the relationship occurs because one of the variavbles causes the other, or whether they perhasps are related for some other reason.  Watch the chapter 6 videos from the GeorgeTown videos collection.!-->
